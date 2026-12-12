@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:crop-winter-pulses-20261101@farmbot.curiosta.com
-DTSTAMP:20261121T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20270101
 SUMMARY:Winter green gram and black gram: sowing window (estimate)
@@ -26,22 +26,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:crop-harvest-20261115@farmbot.curiosta.com
-DTSTAMP:20261121T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261206
 SUMMARY:Paddy harvest window: Agnigangamma Temple plot first\, then the Fis
  hing Pond plot (estimate)
-DESCRIPTION:15 Nov – 5 Dec 2026. Estimate. Rough window from last year's 
- harvest and this year's planting dates. Check the grain before cutting.\n\
- nSource: FarmBot weekly advice https://farmbot.curiosta.com/insights/#harv
- est\n\nMore: https://farmbot.curiosta.com/calendar/#ev-harvest
+DESCRIPTION:15 Nov – 5 Dec 2026. Estimate. The rough harvest window\, abo
+ ut 15 Nov – 5 Dec\, has passed. The satellite does not show harvest yet.
+  Check the grain. Harvest when 80–85% of grains are straw-coloured and h
+ ard.\n\nSource: FarmBot weekly advice https://farmbot.curiosta.com/insight
+ s/#harvest\n\nMore: https://farmbot.curiosta.com/calendar/#ev-harvest
 URL:https://farmbot.curiosta.com/insights/#harvest
 CATEGORIES:Crop work
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:crop-pond-sowing-20261201@farmbot.curiosta.com
-DTSTAMP:20261121T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Green gram on Panchayat Pond water: assumed sowing day (estimate)
@@ -56,7 +57,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:crop-winter-paddy-20261201@farmbot.curiosta.com
-DTSTAMP:20261121T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270108
 SUMMARY:Winter paddy sowing\, only where there is irrigation (estimate)
@@ -72,7 +73,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:crop-summer-pulses-20270215@farmbot.curiosta.com
-DTSTAMP:20261121T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270308
 SUMMARY:Summer green gram and black gram sowing\, if pond water lasts (esti
@@ -87,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:crop-monsoon-paddy-20270608@farmbot.curiosta.com
-DTSTAMP:20261121T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270715
 SUMMARY:Monsoon paddy: nursery and sowing window (estimate)
@@ -103,7 +104,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:crop-mustard-20271015@farmbot.curiosta.com
-DTSTAMP:20261121T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271101
 SUMMARY:Mustard sowing window (estimate)

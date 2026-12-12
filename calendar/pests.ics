@@ -10,14 +10,15 @@ X-WR-CALDESC:Farming dates for Nilabadi\, Bandhugaon\, Koraput\, Odisha. ht
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:pests-pest-week-20261119@farmbot.curiosta.com
-DTSTAMP:20261121T000000Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261126
+UID:pests-pest-week-20261210@farmbot.curiosta.com
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261217
 SUMMARY:Pests and diseases this week: Watch for brown planthopper pest if t
- he crop is a young crop\, still putting out new shoots\, or if it is ear f
- orming or flowering (estimate)
-DESCRIPTION:19 – 25 Nov 2026. Estimate. Worked out from the weather each 
+ he crop is just planted\, or if it is a young crop\, still putting out new
+  shoots\, or if it is ear forming or flowering\, or if it is grain filling
+  or ripening (estimate)
+DESCRIPTION:10 – 16 Dec 2026. Estimate. Worked out from the weather each 
  Saturday\, so only this week is shown. Walk the field and ask KVK Koraput 
  before spraying.\n\nSource: Nilabadi pest alerts https://farmbot.curiosta.
  com/pest-alerts/\n\nMore: https://farmbot.curiosta.com/calendar/#ev-pest-w
