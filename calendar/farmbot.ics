@@ -11,12 +11,12 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:farmbot-weekly-update-20261107@farmbot.curiosta.com
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 RRULE:FREQ=WEEKLY;BYDAY=SA
 SUMMARY:FarmBot weekly update
-DESCRIPTION:Every Saturday · next: Sat 12 Dec 2026. Fixed date. New crop\,
+DESCRIPTION:Every Saturday · next: Sat 26 Dec 2026. Fixed date. New crop\,
   pest and weather news for the plots and the village.\n\nSource: FarmBot w
  eekly reports https://farmbot.curiosta.com/reports/\n\nMore: https://farmb
  ot.curiosta.com/calendar/#ev-weekly-update

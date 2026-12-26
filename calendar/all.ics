@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:crop-winter-pulses-20261101@farmbot.curiosta.com
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20270101
 SUMMARY:Winter green gram and black gram: sowing window (estimate)
@@ -26,7 +26,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:schemes-paddy-buying-20261101@farmbot.curiosta.com
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20270401
 SUMMARY:Paddy buying season in Odisha (estimate)
@@ -43,23 +43,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:crop-harvest-20261115@farmbot.curiosta.com
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261206
 SUMMARY:Paddy harvest window: Agnigangamma Temple plot first\, then the Fis
  hing Pond plot (estimate)
 DESCRIPTION:15 Nov – 5 Dec 2026. Estimate. The rough harvest window\, abo
- ut 15 Nov – 5 Dec\, has passed. The satellite does not show harvest yet.
-  Check the grain. Harvest when 80–85% of grains are straw-coloured and h
- ard.\n\nSource: FarmBot weekly advice https://farmbot.curiosta.com/insight
- s/#harvest\n\nMore: https://farmbot.curiosta.com/calendar/#ev-harvest
+ ut 15 Nov – 5 Dec 2026\, passed. Both plots looked bare or dry on the la
+ test clear photo\, likely harvested.\n\nSource: FarmBot weekly advice http
+ s://farmbot.curiosta.com/insights/#harvest\n\nMore: https://farmbot.curios
+ ta.com/calendar/#ev-harvest
 URL:https://farmbot.curiosta.com/insights/#harvest
 CATEGORIES:Crop work
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:crop-pond-sowing-20261201@farmbot.curiosta.com
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Green gram on Panchayat Pond water: assumed sowing day (estimate)
@@ -74,7 +74,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:crop-winter-paddy-20261201@farmbot.curiosta.com
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270108
 SUMMARY:Winter paddy sowing\, only where there is irrigation (estimate)
@@ -90,7 +90,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:schemes-world-soil-day-20261205@farmbot.curiosta.com
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:World Soil Day
@@ -104,15 +104,14 @@ CATEGORIES:Mandi and schemes
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:pests-pest-week-20261210@farmbot.curiosta.com
-DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261217
+UID:pests-pest-week-20261224@farmbot.curiosta.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20270101
 SUMMARY:Pests and diseases this week: Watch for brown planthopper pest if t
- he crop is just planted\, or if it is a young crop\, still putting out new
-  shoots\, or if it is ear forming or flowering\, or if it is grain filling
-  or ripening (estimate)
-DESCRIPTION:10 – 16 Dec 2026. Estimate. Worked out from the weather each 
+ he crop is a young crop\, still putting out new shoots\, or if it is ear f
+ orming or flowering (estimate)
+DESCRIPTION:24 – 31 Dec 2026. Estimate. Worked out from the weather each 
  Saturday\, so only this week is shown. Walk the field and ask KVK Koraput 
  before spraying.\n\nSource: Nilabadi pest alerts https://farmbot.curiosta.
  com/pest-alerts/\n\nMore: https://farmbot.curiosta.com/calendar/#ev-pest-w
@@ -123,12 +122,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:farmbot-weekly-update-20261107@farmbot.curiosta.com
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 RRULE:FREQ=WEEKLY;BYDAY=SA
 SUMMARY:FarmBot weekly update
-DESCRIPTION:Every Saturday · next: Sat 12 Dec 2026. Fixed date. New crop\,
+DESCRIPTION:Every Saturday · next: Sat 26 Dec 2026. Fixed date. New crop\,
   pest and weather news for the plots and the village.\n\nSource: FarmBot w
  eekly reports https://farmbot.curiosta.com/reports/\n\nMore: https://farmb
  ot.curiosta.com/calendar/#ev-weekly-update
@@ -138,7 +137,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:festivals-makar-sankranti-20270114@farmbot.curiosta.com
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Makar Sankranti
@@ -154,7 +153,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:crop-summer-pulses-20270215@farmbot.curiosta.com
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270308
 SUMMARY:Summer green gram and black gram sowing\, if pond water lasts (esti
@@ -169,7 +168,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:crop-monsoon-paddy-20270608@farmbot.curiosta.com
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270715
 SUMMARY:Monsoon paddy: nursery and sowing window (estimate)
@@ -185,7 +184,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:festivals-raja-20270614@farmbot.curiosta.com
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270616
 SUMMARY:Pahili Raja and Raja Sankranti
@@ -201,7 +200,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:festivals-rath-yatra-20270705@farmbot.curiosta.com
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270706
 SUMMARY:Rath Yatra
@@ -217,7 +216,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:festivals-nuakhai-20270905@farmbot.curiosta.com
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270907
 SUMMARY:Nuakhai\, the new-rice festival
@@ -234,7 +233,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:festivals-kumar-purnima-20271015@farmbot.curiosta.com
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271016
 SUMMARY:Kumar Purnima
@@ -250,7 +249,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:crop-mustard-20271015@farmbot.curiosta.com
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271015
 DTEND;VALUE=DATE:20271101
 SUMMARY:Mustard sowing window (estimate)
